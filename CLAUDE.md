@@ -28,13 +28,13 @@ The phase/step tag goes on its own line immediately after the subject, before th
 - **Don't add features beyond what's asked.** No extra error handling, no extra abstractions, no unrequested refactors.
 - **After every completed step: update `README.md` and follow the journal-anki skill** — this is mandatory, not optional.
   - `README.md`: check off the completed phase in the Roadmap section, add any new forward work, and correct any stale architecture or stack descriptions.
-  - Journal: before suggesting a commit message, follow `~/.claude/skills/journal-anki.md` to write a journal entry (see "Journal (journal-anki)" below).
+  - Journal: before suggesting a commit message, follow `~/.claude/skills/journal-anki/SKILL.md` to write a journal entry (see "Journal (journal-anki)" below).
 
 ---
 
 ## Journal (journal-anki)
 
-At the end of any development phase, before proposing a commit or when the user requests a commit message, follow the journal-anki skill at `~/.claude/skills/journal-anki.md` to write a journal entry — typed **Pattern** / **Anti-Pattern** / **Challenge** / **Decision** sections, plus paired Anki probe cards. **Challenges are mandatory in every entry**: even if none occurred, state that explicitly rather than omitting the section. Retroactively add a challenge to a prior entry if later work reveals a gotcha that existed then.
+At the end of any development phase, before proposing a commit or when the user requests a commit message, follow the journal-anki skill at `~/.claude/skills/journal-anki/SKILL.md` to write a journal entry — typed **Pattern** / **Anti-Pattern** / **Challenge** / **Decision** sections, plus paired Anki probe cards. **Challenges are mandatory in every entry**: even if none occurred, state that explicitly rather than omitting the section. Retroactively add a challenge to a prior entry if later work reveals a gotcha that existed then.
 
 **During the session:** note decisions where a reasonable alternative existed. These are the hardest to reconstruct after the fact. When a fork-in-the-road moment occurs — a design choice, a rejected approach, a tradeoff accepted — record it immediately as a candidate Decision entry rather than trying to reconstruct it when writing the journal.
 
